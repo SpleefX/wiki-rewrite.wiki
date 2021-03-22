@@ -11,4 +11,4 @@ To edit the arena's map, follow the following steps:
 
 4. Run `/<mode> editbuilding <arena>`, for example `/spleef editbuilding testarena`.
 
-5. The arena should now be modified. To test, break any block then run `/<mode arena regenerate <arena>` to see if the new arena is there.
+5. The arena should now be modified. To test, break any block then run `/<mode> arena regenerate <arena>` to see if the new arena is there.
