@@ -1,5 +1,3 @@
-# Events
-
 This page documents the built-in event API and how to use it.
 
 ## Creating a listener
