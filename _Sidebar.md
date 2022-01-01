@@ -1,3 +1,5 @@
+
+## Getting started
 - [Installation guide](https://github.com/SpleefX/wiki-rewrite/wiki/Installation-guide)
 - [FAQ](https://github.com/SpleefX/wiki-rewrite/wiki/FAQ)
 - [Configuration](https://github.com/SpleefX/wiki-rewrite/wiki/Configuration)
