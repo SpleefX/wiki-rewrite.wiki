@@ -2,7 +2,6 @@
 ## Getting started
 - [Installation guide](Installation-guide)
 - [FAQ](FAQ)
-- [Configuration](Configuration)
 - [Configuration Specifications](Configuration-Specifications)
 - [Command Usage](Command-Usage)
 
@@ -12,6 +11,9 @@
 - [Spectating](Spectating)
 - [Leaderboards](Leaderboards)
 - [Scoreboard (Sidebar)](Scoreboard-(Sidebar))
+- [Teams](Teams)
+- [Game Summary](Game Summary)
+- [Power-ups](Power-ups)
 
 ## How To
 - [Create and setup arena](Create-and-setup-arenas)
