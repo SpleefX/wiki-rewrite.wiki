@@ -32,3 +32,46 @@ OnAvailable:
   Unbreakable: false
   TeamColor: false
 ```
+
+## Potions
+Potions follow a fixed, linear format: `TYPE:DURATION:AMPLIFIER`
+- **TYPE**: [The potion type](https://javadoc.io/static/com.github.cryptomorin/XSeries/8.5.0/com/cryptomorin/xseries/XPotion.html#enum-constant-summary)
+- **DURATION**: The duration in ticks (1 second = 20 ticks). Set to `-1` to make potion permanent
+- **AMPLIFIER**: The potion amplifier (buffer). **Starts counting from 0!**
+
+**Example**: 
+```yml
+Effects:
+  - REGENERATION:-1:10 # Permanent regeneration
+  - SATURATION:-1:10 # Permanent saturation
+```
+
+## Titles
+| Field | Type | Required | Description | Notes |
+|--|--|--|--|--|
+| Enabled | [Boolean](https://symfony.com/doc/current/components/yaml/yaml_format.html#booleans) | ❌ | Should the title be displayed | Defaults to `true` |
+| Title | [String](https://symfony.com/doc/current/components/yaml/yaml_format.html#strings) | ❌ | The large title | Leave empty or null to disable |
+| Subtitle | [String](https://symfony.com/doc/current/components/yaml/yaml_format.html#strings) | ❌ | The subtitle | Leave empty or null to disable |
+| FadeIn | [Integer](https://symfony.com/doc/current/components/yaml/yaml_format.html#numbers) | ❌ | The fade-in duration | Measured in ticks |
+| Display | [Integer](https://symfony.com/doc/current/components/yaml/yaml_format.html#numbers) | ❌ | The duration the title should be displayed on screen | Measured in ticks |
+| FadeOut | [Integer](https://symfony.com/doc/current/components/yaml/yaml_format.html#numbers) | ❌ | The fade-out duration | Measured in ticks |
+
+**Example**
+```yml
+  Enabled: true
+  Title: ''
+  Subtitle: '&e{winner} &ahas won the game!'
+  FadeIn: 10.0
+  Display: 40.0
+  FadeOut: 10.0
+```
+
+## Game Mode
+The [game mode](https://minecraft.fandom.com/wiki/Gameplay#Game_modes) in a context.
+
+**Acceptable values:**
+- adventure
+- survival
+- creative
+- spectator
+
