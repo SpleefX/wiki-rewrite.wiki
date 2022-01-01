@@ -17,6 +17,8 @@ This page will cover all information regarding getting SpleefX up and running on
 | 1.14.X | ✔️ |
 | 1.15.X | ✔️ |
 | 1.16.X | ✔️ |
+| 1.17.X | ✔️ |
+| 1.18.X | ✔️ |
 
 2. WorldEdit, or any of its forks that runs on your Minecraft version.
 
