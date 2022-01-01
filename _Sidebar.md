@@ -3,7 +3,7 @@
 - [Installation guide](https://github.com/SpleefX/wiki-rewrite/wiki/Installation-guide)
 - [FAQ](https://github.com/SpleefX/wiki-rewrite/wiki/FAQ)
 - [Configuration](https://github.com/SpleefX/wiki-rewrite/wiki/Configuration)
-- [Configuration Formats](https://github.com/SpleefX/wiki-rewrite/wiki/Configuration-Formats)
+- [Configuration Specifications](Configuration-Specifications)
 - [Command Usage](https://github.com/SpleefX/wiki-rewrite/wiki/Command-Usage)
 
 ## Features
