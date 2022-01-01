@@ -16,17 +16,19 @@ This page's purpose is to be a reference to how certain configuration formats sh
 
 **Example**  (Double Jump item)
 ```yml
-  OnAvailable:
-    Type: feather
-    DisplayName: '&a&lDouble Jump'
-    Lore: []
-    Count: 1.0
-    Enchantments:
-    - ARROW_INFINITE:1
-    ItemFlags:
-    - hide_enchants
-    Skull: null
-    TextureValue: null
-    Unbreakable: false
-    TeamColor: false
+OnAvailable:
+  Type: feather
+  DisplayName: '&a&lDouble Jump'
+  Lore: 
+    - ''
+    - '&eRight click &ato double jump'
+  Count: 1
+  Enchantments:
+  - ARROW_INFINITE:1
+  ItemFlags:
+  - hide_enchants
+  Skull: null
+  TextureValue: null
+  Unbreakable: false
+  TeamColor: false
 ```
