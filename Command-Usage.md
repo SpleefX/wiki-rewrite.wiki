@@ -37,8 +37,8 @@ This page will cover information on using commands, with examples and extra deta
 - [`/spleefx coins reset <player>`](#spleefx-coins-reset-player)
 
 **Arena commands**
-- `/mode arena create <key> <ffa|teams> <arena display name>`
-- `/mode arena remove <arena key>`
+- [`/mode arena create <key> <ffa|teams> <arena display name>`](#mode-arena-create-key-ffateams-arena-display-name)
+- [`/mode arena remove <arena key>`](#mode-arena-remove-arena-key)
 - `/mode arena settings <arena key>`
 - `/mode arena settings <arena key> <option> <value>`
 - `/mode arena lobby <arena key>`
@@ -231,16 +231,6 @@ This page will cover information on using commands, with examples and extra deta
 - `<key>`: A unique key for the arena. Must only contain alphanumeric characters or underscores.
 - `<ffa|teams>`: The arena type. should it be FFA (free for all) or teams.
 - `<arena display name>`: The display name of the arena. This can contain anything.
-
-[↑ Back to top](#overview)
-
----
-
-### `/mode arena remove <arena key>`
-**Permission**: `spleefx.admin.<mode>.arena`<br>
-**Description**: Remove an arena.<br>
-**Arguments**:
-- `<arena key>`: Arena to delete
 
 [↑ Back to top](#overview)
 
