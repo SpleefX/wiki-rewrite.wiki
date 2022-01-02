@@ -79,11 +79,15 @@ This page will cover information on using commands, with examples and extra deta
 
 [↑ Back to top](#overview)
 
+---
+
 ### `/mode joingui`
 **Permission**: `spleefx.<mode>.joingui`<br>
 **Description**: Displays the join GUI for the player<br>
 
 [↑ Back to top](#overview)
+
+---
 
 ### `/mode list`
 **Permission**: `spleefx.<mode>.listarenas`<br>
@@ -91,17 +95,23 @@ This page will cover information on using commands, with examples and extra deta
 
 [↑ Back to top](#overview)
 
+---
+
 ### `/mode leave`
 **Permission**: `spleefx.<mode>.leave`<br>
 **Description**: Leave your current arena<br>
 
 [↑ Back to top](#overview)
 
+---
+
 ### `/mode forcestart`
 **Permission**: `spleefx.<mode>.forcestart`<br>
 **Description**: Bypass the arena countdown and start immediately<br>
 
 [↑ Back to top](#overview)
+
+---
 
 ### `/mode stats [player=self]`
 **Permission**: `spleefx.<mode>.stats`<br>
@@ -111,6 +121,8 @@ This page will cover information on using commands, with examples and extra deta
 
 [↑ Back to top](#overview)
 
+---
+
 ### `/spleefx balance [player=self]`
 **Permission**: `spleefx.balance`<br>
 **Description**: See your balance<br>
@@ -118,6 +130,8 @@ This page will cover information on using commands, with examples and extra deta
 - `[player]`: The player to view the balance of. Defaults to the sender
 
 [↑ Back to top](#overview)
+
+---
 
 ## Admin commands
 ### `/spleefx convertdata <new storage type>`
@@ -128,6 +142,8 @@ This page will cover information on using commands, with examples and extra deta
 
 [↑ Back to top](#overview)
 
+---
+
 ### `/spleefx debug [-local]`
 **Permission**: `spleefx.admin.debug`<br>
 **Description**: Generates a debug report that contains useful information about the server, plugin list, and configuration.<br>
@@ -135,6 +151,8 @@ This page will cover information on using commands, with examples and extra deta
 - `[-local]`: Should the report be generated on https://spleefx.net or dumped to a local `debug.json` file.
 
 [↑ Back to top](#overview)
+
+---
 
 ### `/spleefx debugplayer <player>`
 **Permission**: `spleefx.debugplayer`<br>
@@ -144,6 +162,8 @@ This page will cover information on using commands, with examples and extra deta
 
 [↑ Back to top](#overview)
 
+---
+
 ### `/spleefx luckperms <group>`
 **Permission**: `spleefx.luckperms`<br>
 **Description**: Gives all the default player permissions (join, leave, etc.) to the specified LuckPerms group.<br>
@@ -152,11 +172,15 @@ This page will cover information on using commands, with examples and extra deta
 
 [↑ Back to top](#overview)
 
+---
+
 ### `/spleefx reload`
 **Permission**: `spleefx.admin.reload`<br>
 **Description**: Reloads the plugin's configuration files. This command should always be preferred over a restart when possible.<br>
 
 [↑ Back to top](#overview)
+
+---
 
 ### `/spleefx coins add <player> <amount>`
 **Permission**: `spleefx.admin.coins`<br>
@@ -167,6 +191,8 @@ This page will cover information on using commands, with examples and extra deta
 
 [↑ Back to top](#overview)
 
+---
+
 ### `/spleefx coins set <player> <amount>`
 **Permission**: `spleefx.admin.coins`<br>
 **Description**: Sets the coins of specified player to the given amount<br>
@@ -176,6 +202,8 @@ This page will cover information on using commands, with examples and extra deta
 
 [↑ Back to top](#overview)
 
+---
+
 ### `/spleefx coins take <player> <amount>`
 **Permission**: `spleefx.admin.coins`<br>
 **Description**: Takes coins from the specified player<br>
@@ -184,6 +212,8 @@ This page will cover information on using commands, with examples and extra deta
 - `<amount>`: The amount of coins to take
 
 [↑ Back to top](#overview)
+
+---
 
 ### `/spleefx coins reset <player>`
 **Permission**: `spleefx.admin.coins`<br>
