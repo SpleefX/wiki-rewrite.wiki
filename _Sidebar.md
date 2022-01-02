@@ -14,6 +14,7 @@
 - [Teams](Teams)
 - [Game Summary](Game-Summary)
 - [Power-ups](Power-ups)
+- [Spawn-point Scanner](Spawn-point-Scanner)
 
 ## How To
 - [Create and setup arena](Create-and-setup-arenas)
