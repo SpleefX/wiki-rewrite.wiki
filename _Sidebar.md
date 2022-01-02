@@ -12,7 +12,7 @@
 - [Leaderboards](Leaderboards)
 - [Scoreboard (Sidebar)](Scoreboard-(Sidebar))
 - [Teams](Teams)
-- [Game Summary](Game-Summary)
+- [Game summary](Game-Summary)
 - [Power-ups](Power-ups)
 - [Spawn-point scanner](Spawn-point-Scanner)
 
