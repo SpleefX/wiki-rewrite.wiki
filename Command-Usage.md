@@ -224,3 +224,128 @@ This page will cover information on using commands, with examples and extra deta
 [↑ Back to top](#overview)
 
 ## Arena commands
+### `/mode arena create <key> <ffa|teams> <arena display name>`
+**Permission**: `spleefx.admin.<mode>.arena`<br>
+**Description**: Create a new arena. See [Arena](Arena) for more information<br>
+**Arguments**:
+- `<key>`: A unique key for the arena. Must only contain alphanumeric characters or underscores.
+- `<ffa|teams>`: The arena type. should it be FFA (free for all) or teams.
+- `<arena display name>`: The display name of the arena. This can contain anything.
+
+[↑ Back to top](#overview)
+
+---
+
+### `/mode arena remove <arena key>`
+**Permission**: `spleefx.admin.<mode>.arena`<br>
+**Description**: Remove an arena.<br>
+**Arguments**:
+- `<arena key>`: Arena to delete
+
+[↑ Back to top](#overview)
+
+---
+
+### `/mode arena remove <arena key>`
+**Permission**: `spleefx.admin.<mode>.arena`<br>
+**Description**: Remove an arena.<br>
+**Arguments**:
+- `<arena key>`: Arena to delete
+
+[↑ Back to top](#overview)
+
+---
+
+### `/mode arena settings <arena key>`
+**Permission**: `spleefx.admin.<mode>.arena`<br>
+**Description**: Displays the settings GUI for the arena.<br>
+**Arguments**:
+- `<arena key>`: Arena to edit settings for
+
+[↑ Back to top](#overview)
+
+---
+
+### `/mode arena settings <arena key> <option> <value>`
+**Permission**: `spleefx.admin.<mode>.arena`<br>
+**Description**: Edits an option directly. Useful for large numbers or successive edits.<br>
+**Arguments**:
+- `<arena key>`: Arena to edit for
+- `<option>`: The option to edit. Possible options:
+   - `deathLevel` - Positive integer
+   - `toggle`
+   - `enable`
+   - `disable`
+   - `displayName` - String
+   - `gameTime` - Positive integer
+   - `powerupsRadius` - Positive integer
+   - `maxPlayerCount` - Positive integer
+   - `membersPerTeam` - Positive integer
+   - `minimum` - Positive integer
+   - `teams` - List of teams keys
+ - `<value>`: The value of the option. 
+
+
+[↑ Back to top](#overview)
+
+---
+### `/mode arena lobby <arena key>`
+**Permission**: `spleefx.admin.<mode>.arena`<br>
+**Description**: Sets the lobby of the arena.<br>
+**Arguments**:
+- `<arena key>`: Arena to set lobby for
+
+[↑ Back to top](#overview)
+
+---
+
+### `/mode arena removelobby <arena key>`
+**Permission**: `spleefx.admin.<mode>.arena`<br>
+**Description**: Removes the lobby of the arena.<br>
+**Arguments**:
+- `<arena key>`: Arena to remove lobby for
+
+[↑ Back to top](#overview)
+
+---
+
+### `/mode arena powerupscenter <arena key>`
+**Permission**: `spleefx.admin.<mode>.arena`<br>
+**Description**: Sets the center location in which power-ups would be distributed around.<br>
+**Arguments**:
+- `<arena key>`: Arena to set center for. See [Power-ups](Power-ups) for more information
+
+[↑ Back to top](#overview)
+
+---
+
+### `/mode arena finishingloc <arena key>`
+**Permission**: `spleefx.admin.<mode>.arena`<br>
+**Description**: Sets the location where players would go after finishing the game.<br>
+**Arguments**:
+- `<arena key>`: Arena to set for
+
+[↑ Back to top](#overview)
+
+---
+
+### `/mode arena spawnpoint <arena key> <team or player no.>`
+**Permission**: `spleefx.admin.<mode>.arena`<br>
+**Description**: Sets the spawn-point for the given team, or player number.<br>
+**Arguments**:
+- `<arena key>`: Arena to set spawn-point in
+- `<team or player no.>`: The team key, or the player number. Accepts `all` and [`scan`](Spawn-point-Scanner).
+
+[↑ Back to top](#overview)
+
+---
+
+### `/mode arena regenerate <arena key>`
+**Permission**: `spleefx.admin.<mode>.arena`<br>
+**Description**: Forcibly regenerates the arena.<br>
+**Arguments**:
+- `<arena key>`: Arena to regenerate
+
+[↑ Back to top](#overview)
+
+### More arena commands
