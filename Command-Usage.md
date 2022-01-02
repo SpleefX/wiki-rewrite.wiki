@@ -1,3 +1,4 @@
+
 This page will cover information on using commands, with examples and extra details wherever needed.
 
 | Type | Command |
@@ -344,4 +345,172 @@ This page will cover information on using commands, with examples and extra deta
 
 ---
 
-### More arena commands
+## More arena commands
+### `/mode editbuilding <arena key>`
+**Permission**: `spleefx.<mode>.editbuilding`<br>
+**Description**: Edits the arena's schematic. Must run `//copy` before<br>
+**Arguments**:
+- `<arena key>`: Arena to edit for
+
+[↑ Back to top](#overview)
+
+---
+
+### `/mode powerups <arena key>`
+**Permission**: `spleefx.<mode>.powerups`<br>
+**Description**: Displays the power-ups GUI for the arena<br>
+**Arguments**:
+- `<arena key>`: Arena to edit power-ups for
+
+[↑ Back to top](#overview)
+
+---
+
+### `/mode schedule add <arena key> <seconds> <command>`
+**Permission**: `spleefx.<mode>.schedule`<br>
+**Description**: Schedules a command to run inside an arena after a delay of seconds.<br>
+**Arguments**:
+- `<arena key>`: Arena to schedule for for
+- `<seconds>`: The delay to wait before running the command
+- `<command>`: The command to execute. Does not require `/` before it.
+
+[↑ Back to top](#overview)
+
+---
+
+### `/mode schedule list <arena key>`
+**Permission**: `spleefx.<mode>.schedule`<br>
+**Description**: Lists all scheduled commands in an arena<br>
+**Arguments**:
+- `<arena key>`: Arena to list for
+
+[↑ Back to top](#overview)
+
+---
+
+### `/mode teams add <arena key> <team>`
+**Permission**: `spleefx.admin.<mode>.teams`<br>
+**Description**: Adds a team to the arena<br>
+**Arguments**:
+- `<arena key>`: Arena to add team for
+- `<team>`: Team key to add
+
+[↑ Back to top](#overview)
+
+---
+### `/mode teams remove <arena key> <team>`
+**Permission**: `spleefx.admin.<mode>.teams`<br>
+**Description**: Removes a team from the arena<br>
+**Arguments**:
+- `<arena key>`: Arena to remove team from
+- `<team>`: Team key to remove
+
+[↑ Back to top](#overview)
+
+---
+
+### `/mode teams list <arena key>`
+**Permission**: `spleefx.admin.<mode>.teams`<br>
+**Description**: Lists all teams in an arena<br>
+**Arguments**:
+- `<arena key>`: Arena to list for
+
+[↑ Back to top](#overview)
+
+---
+
+### `/mode whydisabled <arena key>`
+**Permission**: `spleefx.<mode>.whydisabled`<br>
+**Description**: See why an arena is disabled (i.e. any missing setup)<br>
+**Arguments**:
+- `<arena key>`: Arena to check for
+
+[↑ Back to top](#overview)
+
+---
+
+## Splegg commands
+
+### `/splegg materials add <arena key> <materials...>`
+**Permission**: `spleefx.splegg.materials`<br>
+**Description**: Add a list of destroyable / undestroyable materials to an arena<br>
+**Arguments**:
+- `<arena key>`: Arena to add for
+- `<materials...>`: Materials to add. Separate by spaces to add multiple.
+
+[↑ Back to top](#overview)
+
+---
+
+### `/splegg materials remove <arena key> <materials...>`
+**Permission**: `spleefx.splegg.materials`<br>
+**Description**: Removes a list of destroyable / undestroyable materials from an arena<br>
+**Arguments**:
+- `<arena key>`: Arena to remove for
+- `<materials...>`: Materials to remove. Separate by spaces to remove multiple.
+
+[↑ Back to top](#overview)
+
+---
+
+### `/splegg materials list <arena key>`
+**Permission**: `spleefx.splegg.materials`<br>
+**Description**: List all destroyable/undestroyable materials in an arena<br>
+**Arguments**:
+- `<arena key>`: Arena to list for
+
+[↑ Back to top](#overview)
+
+---
+
+## Extension commands
+
+### `/spleefx extensions load <extension>`
+**Permission**: `spleefx.admin.extensions`<br>
+**Description**: Loads an extension into memory<br>
+**Arguments**:
+- `<extension>`: Extension to load
+
+[↑ Back to top](#overview)
+
+---
+
+### `/spleefx extensions reload <extension>`
+**Permission**: `spleefx.admin.extensions`<br>
+**Description**: Reloads an extension settings<br>
+**Arguments**:
+- `<extension>`: Extension to reload
+
+[↑ Back to top](#overview)
+
+---
+
+### `/spleefx extensions enable <extension>`
+**Permission**: `spleefx.admin.extensions`<br>
+**Description**: Enable an extension<br>
+**Arguments**:
+- `<extension>`: Extension to enable
+
+[↑ Back to top](#overview)
+
+---
+
+### `/spleefx extensions disable <extension>`
+**Permission**: `spleefx.admin.extensions`<br>
+**Description**: Disable an extension<br>
+**Arguments**:
+- `<extension>`: Extension to disable
+
+[↑ Back to top](#overview)
+
+---
+
+### `/spleefx extensions toggle <extension>`
+**Permission**: `spleefx.admin.extensions`<br>
+**Description**: Toggle an extension (enabled/disabled). Useful for running commands <br>
+**Arguments**:
+- `<extension>`: Extension to toggle
+
+[↑ Back to top](#overview)
+
+---
