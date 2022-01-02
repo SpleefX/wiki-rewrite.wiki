@@ -50,26 +50,26 @@ This page will cover information on using commands, with examples and extra deta
 - [`/mode arena regenerate <arena key>`](#mode-arena-regenerate-arena-key)
 
 **More arena commands**
-- `/mode editbuilding <arena key>`
-- `/mode powerups <arena key>`
-- `/mode schedule add <arena key> <seconds> <command>`
-- `/mode schedule list <arena key>`
-- `/mode teams add <arena key> <team>`
-- `/mode teams remove <arena key> <team>`
-- `/mode teams list <arena key>`
-- `/mode whydisabled <arena key>`
+- [`/mode editbuilding <arena key>`](#mode-editbuilding-arena-key)
+- [`/mode powerups <arena key>`](#mode-powerups-arena-key)
+- [`/mode schedule add <arena key> <seconds> <command>`](#mode-schedule-add-arena-key-seconds-command)
+- [`/mode schedule list <arena key>`](#mode-schedule-list-arena-key)
+- [`/mode teams add <arena key> <team>`](#mode-teams-add-arena-key-team)
+- [`/mode teams remove <arena key> <team>`](#mode-teams-remove-arena-key-team)
+- [`/mode teams list <arena key>`](#mode-teams-list-arena-key)
+- [`/mode whydisabled <arena key>`](#mode-whydisabled-arena-key)
 
 **Splegg commands**
-- `/splegg materials add <arena key> <material>`
-- `/splegg materials remove <arena key> <material>`
-- `/splegg materials list <arena key>`
+- [`/splegg materials add <arena key> <material>`](#splegg-materials-add-arena-key-materials)
+- [`/splegg materials remove <arena key> <material>`](#splegg-materials-remove-arena-key-materials)
+- [`/splegg materials list <arena key>`](#splegg-materials-list-arena-key)
 
 **Extension commands**
-- `/spleefx extensions load <extension>`
-- `/spleefx extensions reload <extension>`
-- `/spleefx extensions enable <extension>`
-- `/spleefx extensions disable <extension>`
-- `/spleefx extensions toggle <extension>`
+- [`/spleefx extensions load <extension>`](#spleefx-extensions-load-extension)
+- [`/spleefx extensions reload <extension>`](#spleefx-extensions-reload-extension)
+- [`/spleefx extensions enable <extension>`](#spleefx-extensions-enable-extension)
+- [`/spleefx extensions disable <extension>`](#spleefx-extensions-disable-extension)
+- [`/spleefx extensions toggle <extension>`](#spleefx-extensions-toggle-extension)
 
 ---
 
