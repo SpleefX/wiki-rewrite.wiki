@@ -18,23 +18,23 @@ This page will cover information on using commands, with examples and extra deta
 
 **User commands**
 - [`/mode join [arena]`](#mode-join-arena)
-- `/mode joingui`
-- `/mode list`
-- `/mode leave`
-- `/mode forcestart`
-- `/mode stats [player=self]`
-- `/spleefx balance [player=self]`
+- [`/mode joingui`](#mode-joingui)
+- [`/mode list`](#mode-list)
+- [`/mode leave`](#mode-leave)
+- [`/mode forcestart`](#mode-forcestart)
+- [`/mode stats [player=self]`](#mode-stats-playerself)
+- [`/spleefx balance [player=self]`](#spleefx-balance-playerself)
 
 **Admin commands**
-- `/spleefx convertdata <new storage type>`
-- `/spleefx debug [-local]`
-- `/spleefx debugplayer <player>`
-- `/spleefx luckperms <group>`
-- `/spleefx reload`
-- `/spleefx coins add <player> <amount>`
-- `/spleefx coins set <player> <amount>`
-- `/spleefx coins take <player> <amount>`
-- `/spleefx coins reset <player>`
+- [`/spleefx convertdata <new storage type>`](#spleefx-convertdata-new-storage-type)
+- [`/spleefx debug [-local]`](#spleefx-debug--local)
+- [`/spleefx debugplayer <player>`](#spleefx-debugplayer-player)
+- [`/spleefx luckperms <group>`](#spleefx-luckperms-group)
+- [`/spleefx reload`](#spleefx-reload)
+- [`/spleefx coins add <player> <amount>`](#spleefx-coins-add-player-amount)
+- [`/spleefx coins set <player> <amount>`](#spleefx-coins-set-player-amount)
+- [`/spleefx coins take <player> <amount>`](#spleefx-coins-take-player-amount)
+- [`/spleefx coins reset <player>`](#spleefx-coins-reset-player)
 
 **Arena commands**
 - `/mode arena create <key> <ffa|teams> <arena display name>`
@@ -174,6 +174,8 @@ This page will cover information on using commands, with examples and extra deta
 - `<player>`: Player to set coins for
 - `<amount>`: The amount of coins
 
+[↑ Back to top](#overview)
+
 ### `/spleefx coins take <player> <amount>`
 **Permission**: `spleefx.admin.coins`<br>
 **Description**: Takes coins from the specified player<br>
@@ -181,9 +183,14 @@ This page will cover information on using commands, with examples and extra deta
 - `<player>`: Player to take coins from
 - `<amount>`: The amount of coins to take
 
+[↑ Back to top](#overview)
+
 ### `/spleefx coins reset <player>`
 **Permission**: `spleefx.admin.coins`<br>
 **Description**: Sets the player's coins to zero.<br>
 **Arguments**:
 - `<player>`: Player to reset coins for
 
+[↑ Back to top](#overview)
+
+## Arena commands
