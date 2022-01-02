@@ -70,6 +70,8 @@ This page will cover information on using commands, with examples and extra deta
 - `/spleefx extensions disable <extension>`
 - `/spleefx extensions toggle <extension>`
 
+---
+
 ## User commands
 ### `/mode join [arena]`
 **Permission**: `spleefx.<mode>.join`<br>
@@ -223,6 +225,8 @@ This page will cover information on using commands, with examples and extra deta
 
 [↑ Back to top](#overview)
 
+---
+
 ## Arena commands
 ### `/mode arena create <key> <ffa|teams> <arena display name>`
 **Permission**: `spleefx.admin.<mode>.arena`<br>
@@ -337,5 +341,7 @@ This page will cover information on using commands, with examples and extra deta
 - `<arena key>`: Arena to regenerate
 
 [↑ Back to top](#overview)
+
+---
 
 ### More arena commands
