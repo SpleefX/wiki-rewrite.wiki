@@ -39,14 +39,14 @@ This page will cover information on using commands, with examples and extra deta
 **Arena commands**
 - [`/mode arena create <key> <ffa|teams> <arena display name>`](#mode-arena-create-key-ffateams-arena-display-name)
 - [`/mode arena remove <arena key>`](#mode-arena-remove-arena-key)
-- `/mode arena settings <arena key>`
-- `/mode arena settings <arena key> <option> <value>`
-- `/mode arena lobby <arena key>`
-- `/mode arena removelobby <arena key>`
-- `/mode arena powerupscenter <arena key>`
-- `/mode arena finishingloc <arena key>`
-- `/mode arena spawnpoint <arena key> <team or player no.>`
-- `/mode arena regenerate <arena key>`
+- [`/mode arena settings <arena key>`](#mode-arena-settings-arena-key)
+- [`/mode arena settings <arena key> <option> <value>`](#mode-arena-settings-arena-key-option-value)
+- [`/mode arena lobby <arena key>`](#mode-arena-lobby-arena-key)
+- [`/mode arena removelobby <arena key>`](#mode-arena-removelobby-arena-key)
+- [`/mode arena powerupscenter <arena key>`](#mode-arena-powerupscenter-arena-key)
+- [`/mode arena finishingloc <arena key>`](#mode-arena-finishingloc-arena-key)
+- [`/mode arena spawnpoint <arena key> <team or player no.>`](#mode-arena-spawnpoint-arena-key-team-or-player-no)
+- [`/mode arena regenerate <arena key>`](#mode-arena-regenerate-arena-key)
 
 **More arena commands**
 - `/mode editbuilding <arena key>`
