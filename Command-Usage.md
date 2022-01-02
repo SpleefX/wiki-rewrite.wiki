@@ -267,10 +267,10 @@ This page will cover information on using commands, with examples and extra deta
 **Arguments**:
 - `<arena key>`: Arena to edit for
 - `<option>`: The option to edit. Possible options:
-   - `deathLevel` - Positive integer
    - `toggle`
    - `enable`
    - `disable`
+   - `deathLevel` - Positive integer
    - `displayName` - String
    - `gameTime` - Positive integer
    - `powerupsRadius` - Positive integer
