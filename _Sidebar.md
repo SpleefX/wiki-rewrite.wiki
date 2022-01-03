@@ -15,11 +15,7 @@
 - [Game summary](Game-Summary)
 - [Power-ups](Power-ups)
 - [Spawn-point scanner](Spawn-point-Scanner)
-
-## Messages
-- [Edit messages](Edit-messages)
-- [Translations](Translations)
-- [Placeholders](Placeholders)
+- [Messages](Messages)
 
 ## Developer API
 - [Events](Events)
