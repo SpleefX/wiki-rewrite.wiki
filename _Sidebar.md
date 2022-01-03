@@ -16,11 +16,6 @@
 - [Power-ups](Power-ups)
 - [Spawn-point scanner](Spawn-point-Scanner)
 
-## How To
-- [Create and setup arena](Create-and-setup-arenas)
-- [Create an extension](Create-an-extension)
-- [Edit an arena's map](Edit-an-arena's-map)
-
 ## Messages
 - [Edit messages](Edit-messages)
 - [Translations](Translations)
