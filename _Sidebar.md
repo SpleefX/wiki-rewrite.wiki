@@ -17,6 +17,9 @@
 - [Spawn-point scanner](Spawn-point-Scanner)
 - [Messages](Messages)
 
+## How-to
+- [Edit an arena's map](Edit-an-arena's-map)
+
 ## Developer API
 - [Events](Events)
 - [API Usage](API-Usage)
