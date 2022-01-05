@@ -2,6 +2,8 @@ Double jumps are a simple but fun mechanic in games, where players would be able
 
 Each player will have a specific amount of double jumps in each game, with a cooldown between using them.
 
+Double jumps can be edited in `/SpleefX/extensions/standard/<mode>.yml`, `DoubleJump` section.
+
 ## Configuration
 | Field | Description |
 |--|--|
