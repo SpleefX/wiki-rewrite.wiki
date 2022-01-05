@@ -1,13 +1,3 @@
-This page will cover details on how to completely customize the double-jumps system in extensions
-
->**Page Index**:
-> 1. [What are double jumps?](Double-Jumps#what-are-double-jumps)
-> 2. [Components](Double-Jumps#components)
-> 3. [Items](Double-Jumps#items)
-> 4. [Scoreboards](Double-Jumps#scoreboards)
----
-
-# What are double jumps?
 Double jumps are a simple but fun mechanic in games, where players would be able to jump twice in air as a mean to get launched into the air with a velocity. 
 
 Each player will have a specific amount of double jumps in each game, with a cooldown between using them.
