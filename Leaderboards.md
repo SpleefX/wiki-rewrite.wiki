@@ -44,6 +44,8 @@ Format: "&6#{pos} &e{player} &7- &f{score}"
 
 Create the holograms with the text as demonstrated in the screenshot below
 
+(Text: `%spleefx_wins_1:global:format%`)
+
 ![Demo](https://i.imgur.com/2WF3kUo.png)
 
 They should get translated as follows:
