@@ -1,7 +1,6 @@
 
 ## Getting started
 - [Installation guide](Installation-guide)
-- [FAQ](FAQ)
 - [Configuration Specifications](Configuration-Specifications)
 - [Command Usage](Command-Usage)
 
