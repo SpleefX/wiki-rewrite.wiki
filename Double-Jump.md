@@ -2,7 +2,7 @@ Double jumps are a simple but fun mechanic in games, where players would be able
 
 Each player will have a specific amount of double jumps in each game, with a cooldown between using them.
 
-# Configuration
+## Configuration
 | Field | Description |
 |--|--|
 | Enabled | Whether should double jumps be enabled in this extension or not |
@@ -12,7 +12,7 @@ Each player will have a specific amount of double jumps in each game, with a coo
 | DoubleJumpItems | Items which double-jump the player when they left/right click on them. See `Items` below. |
 | LaunchVelocity | The velocity which controls how the player is launched. See [Understand vectors](Understand-vectors#Useful-resources) for more information. |
 
-# Items
+## Items
 Represents items which, if available, double jump the player when they right/left click with them.
 
 **There are 2 sections of these items**:
@@ -29,5 +29,10 @@ For information on items format, see the [items](Configuration-Specs#items) sect
 | OnAvailable | See above |
 | OnUnavailable | See above |
 
-# Scoreboards
+## Scoreboards
 Double jumps introduces the following placeholder: `{double_jumps}`. This placeholder will represent the amount of double jumps the player has.
+
+## Permissions
+It is possible to give permission nodes that override the default number of double jumps a player has.
+
+To do so, use the permission node: `spleefx.<mode>.double_jumps.<amount>`
