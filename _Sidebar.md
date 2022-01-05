@@ -20,6 +20,10 @@
 ## How-to
 - [Edit an arena's map](Edit-an-arena's-map)
 
+## Abilities
+- [Double Jumps](Double-Jumps)
+- [Triple Arrows](Triple-Arrows)
+
 ## Developer API
 - [Events](Events)
 - [API Usage](API-Usage)<br>
