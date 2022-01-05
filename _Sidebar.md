@@ -21,7 +21,7 @@
 - [Edit an arena's map](Edit-an-arena's-map)
 
 ## Abilities
-- [Double Jumps](Double-Jumps)
+- [Double Jump](Double-Jump)
 - [Triple Arrows](Triple-Arrows)
 
 ## Developer API
