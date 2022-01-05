@@ -1,4 +1,4 @@
-Arenas represent the core concept in SpleefX. Think of arenas as stadiums. They represent a fixed area, predefined locations, and a minimum / maximum player count.
+Arenas represent the core concept of games in SpleefX. Think of arenas as stadiums. They represent a fixed area, predefined locations, and a minimum / maximum player count.
 
 [SpleefX | Setup under 3 minutes - YouTube](https://www.youtube.com/watch?v=ls2515dUCg4)
 
